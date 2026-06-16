@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE BURROW — Franz Kafka Voice Model</title>
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type"        content="website">
+<meta property="og:url"         content="https://lerugray.github.io/the-burrow/">
+<meta property="og:title"       content="THE BURROW">
+<meta property="og:description" content="Franz Kafka, runnable. One model, two faces — the anxious late-night correspondent and the affectless bureaucratic dread he authored. 7B parameters, Qwen2.5 base, runs locally.">
+<meta property="og:image:alt"   content="THE BURROW — a Franz Kafka voice model (7B)">
+
+<!-- Twitter -->
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:url"         content="https://lerugray.github.io/the-burrow/">
+<meta name="twitter:title"       content="THE BURROW">
+<meta name="twitter:description" content="Franz Kafka, runnable. Two faces of one model — the man and the work. 7B, local.">
+
+<link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+
+<div class="scanlines" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============================================================
+     HEADER — dossier / file-cover treatment
+     ============================================================ -->
+<header class="site-header">
+  <div class="file-rule-top" aria-hidden="true"></div>
+  <div class="file-rule-thin" aria-hidden="true"></div>
+
+  <div class="header-inner">
+    <span class="lab-crumb">
+      Part of <a href="https://lerugray.github.io/the-elect/" target="_blank" rel="noopener">The Elect</a> — a one-person voice lab
+    </span>
+
+    <h1 class="persona-title">
+      <span class="case-stamp">DER BAU · CASE FILE · NO. K—1924</span>
+      THE BURROW
+    </h1>
+
+    <span class="persona-dates">Franz Kafka · 1883–1924 · Prague</span>
+    <span class="persona-register">insurance clerk by day · author of the precise nightmare by night</span>
+
+    <div class="header-file-rule" aria-hidden="true">
+      <span class="file-line"></span>
+      <span class="file-ornament">⊟ THE MAN &nbsp;·&nbsp; THE WORK ⊟</span>
+      <span class="file-line"></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================================================
+       PORTRAIT + CAPTION
+       ============================================================ -->
+  <section class="portrait-section">
+    <div class="container">
+      <div class="portrait-grid">
+
+        <!-- ASCII portrait — calmed: opacity 0.8, soft cool tint -->
+        <div class="portrait-frame" aria-label="ASCII portrait of Franz Kafka">
+          <pre class="ascii-portrait" aria-hidden="true" id="asciiPortrait">                                                                          . . ....:..:::::::::::::::
+                                           .       . ..  .                . ......:.::::::::::::::::
+                                            :+XXXXXXXXXxxXXXXX$X;         .......:.:::::::::::::::::
+                                         .+$XXXxX$&amp;$$$$$$$&amp;$$&amp;$&amp;$X$X+   ......:..:::::::::::::::::::
+                                       +X$$$X$$$$&amp;&amp;&amp;&amp;&amp;$$$$$&amp;$$&amp;$$$$$$X$x:...........::::::::::::::::
+                                     $&amp;$X$$&amp;$&amp;$&amp;&amp;&amp;&amp;&amp;&amp;&amp;$&amp;$$$X$&amp;&amp;$&amp;&amp;$$&amp;$$$$&amp;X+....::::::::::::::::::::
+                                    x$X$X$&amp;$$$$$X$$$$$&amp;$$$X$X$$$&amp;&amp;&amp;$&amp;&amp;&amp;$$$&amp;&amp;$:::.:::::::::::::::::::
+                                  +$$&amp;&amp;&amp;&amp;$&amp;XX$$$$$$&amp;&amp;&amp;&amp;$$$$&amp;&amp;$$$$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;x...:::::::::::::::::::
+                                 :&amp;&amp;&amp;&amp;&amp;&amp;$&amp;$$$$&amp;$&amp;&amp;&amp;&amp;$&amp;$$&amp;$$&amp;&amp;&amp;&amp;&amp;&amp;$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;;...::::::::::::::::::
+                                +$$&amp;$&amp;&amp;&amp;$$$$$&amp;&amp;$&amp;&amp;&amp;$X$$X&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$::.:::::::::::;::::::
+                               x$&amp;$&amp;$XX&amp;&amp;&amp;$$$XXXXxXxXxXX$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;X::::::::::::::::;:;;
+                              xX$$$&amp;&amp;&amp;$$X$&amp;&amp;$xxx++x+XXxXXx$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;X::::::::;::;;;::;:;
+                             .X$$$$X$$X$X$$XXXx++++x+xxxxx$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;+:::;::::;:;;;::;::
+                            .$&amp;&amp;&amp;$$X$$$X++xx+x+;;;;;;:;+xxxX&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$:;:;::;;;;;;;;;;;;
+                            +$$&amp;$$$$X$x;:.  .. ..      .;;xx+xXX$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;+:;:;;;:;:;::;;;;:
+                           .$&amp;$$$$$&amp;x;: .                    .::+xX$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;;;;;;:;;;;;:;;;:;;
+                            X$&amp;$$$X+:                          .:;;x$$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;$;;;;;;;;::;:::::;:
+                           .x$$$$$x:                           ..::xXx&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;X;;;;::;:;:;;::;;;;
+                        . ..;xXXx+;                             ::;;+xX$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;;:;;;;;;;;::;:;:;;:
+                   . ..   . +X$XX+:                             ::::;xX$$&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;::;;;;;;;;;;;;;;;;;
+              . . .  ....  ..x$X+                               .:;:;+XXX&amp;&amp;&amp;&amp;&amp;&amp;&amp;$;;;;;;;;;;;:;;;;;;;
+                . ... . .   .+$X:                                ..::++xXX$&amp;&amp;&amp;&amp;&amp;;;;;;;;;;;;;;;;;;;;;
+           .    ... ..   ;    X$: .;;::;:                  ...;+++x++xxxXX$&amp;&amp;&amp;&amp;:+Xx+;;;;;;;;;;;;;;;;
+             .  . ...... .     x; .:;++xxxX$XXx;.      .;X$$$$$$&amp;$&amp;&amp;&amp;$XXXXX&amp;$&amp;&amp;$X+xXx;;;;;;;;;;;;;;;
+             .... .... ....     .     ;:  .:+;+++:    ;XXXx+;;;;;;;+xX$XxX$&amp;X&amp;XxX$&amp;$x;;;;;;;;;;;;;;;
+           ...  .........:   .        ;  ; X..+:..   :xXx;;;   $xX$Xx+xxxxXX$$&amp;$XX&amp;x+;;;;;;;;;;;;;;;
+       ... .  . . ......::.               .. :        X$x;:   +x:.xX+:;+xXX$$&amp;&amp;&amp;XX$+;;;;;;;;;;;;;;;;
+       ......... ..........                           +xx    .:;:+;: .:;+xXXXX&amp;&amp;XXx;:;;;;;;;;;;;;;;;
+       . ... .......::..:..                          :+++;.           :++xXX$$$&amp;XX;;;;;;;;;;;;;;;;;;
+    .  . . .... ..........:                          :+x+;:          .++X$$$$&amp;&amp;$$x;;;;;;;;;;;;;;;;;;
+  .  .   .........:...::::.:.    .                   :++++::        :;+XX$X$$$$X+;;;;;;;;;;;;;;;;;;;
+    ... ....... .....::..:::.::.:..                   ;++x;:.      ::+x$X$X$$XX+;;;;;;;;;+;;;;;;;;;;
+  .  .............:::::::.:.:.::::                    ;+;;X;... ..;+x$$$$Xx+++;;+;;;;;;;;;;;;;;;;;;;
+ . ..................::.:::.:::::.                   .;Xxx&amp;x;...;;+x$$XXX+:;;;+;;;;;;;;;;;+;;;;;;;;;
+   . ..................:.:.:::::::.                :+x&amp;$&amp;$X+;:::;+xX$$$&amp;$;;;;+;;;;;;+;;;+;+;+;+;;;;+
+  . ...........:..::.:::::::::::::.                  :+++++;;;++++X$X$$$X;;;++;+;;;+;+;;;;+;;+;+;;+;
+ . ......:..:.....:.:::::::::::::::.                  .:;+++++xxXXX$X$&amp;$+;;+;+;+++++++++++++++;;++++
+...................::::.:.:..:....::       ::   ::.   ;xxxX$X++xXXX$$$$&amp;$++;++++++;+++++++++;+++++++
+............::.:.::::::::::::::::::::.              :::;++++;;+xXX$$$&amp;$$$$$+++++++++++++++++++++;+++
+ ......:...:..::::.:.:::::.::::::::::::.         .;;+;;++;;:;+xx$$$&amp;&amp;x$$$$$$$++;+;++++++++++++++++++
+.........::.::::.:::.:::::::::::::::::::.          .::::;;+++xX$&amp;&amp;&amp;&amp;xX$$$$$$$$$+;;+;;;+++++++;++++++
+........:.::::::::.::::::::::::::::::::  ::..          ::;+xXX$&amp;&amp;&amp;$+;$$$$$$$$$$$$$x++++;+++++++++;++
+.........::::::::::::::::::::::::::::::   ..         .::+xXX$$&amp;&amp;&amp;x++$$&amp;$$$$$$$$$$$$$$x++++++++++++++
+ .....:...:::::::::::.::::::::.:.::::::     ::;:. :::;+xX$&amp;&amp;&amp;&amp;$x+;;$$$$$$$$$$$$$$$$$$$$X++;;+;+++;++
+.......::.:::::::::::::::.::::::::;xXX:      ..:++xxxXX$&amp;&amp;&amp;X+;+;:;+$$$$$$$$$$$$$$$$$$$$$$$$Xx++;;+++
+......::::::::::::::::::::::::;XX$XXXXx       ..::;+xxXXX.. ::  .+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$x++++
+ ....::::.::::::::::::::+xXX$XX$$$XXXXX         .;;;++          ;X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$x
+......:::::::::::::::xXXXXXXXXXXX$XXX$X       .  ...           .;$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+...:.::.:::::::::+XXXX$X$X$X$XXXX$XXX$X        .:               $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+.:.::::::::::+XXX$X$X$$X$XXX$X$$X$XXX$X    :     ;             x$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+:::.:::::::+X$XX$$XX$X$XX$$$$XX$XXX$$$$    : :;;+Xx          :X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+.::::::::;XXXXXXXX$XX$$X$XX$X$X$$XX$$XX    ;;;;;X$X+        .$XX$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+:.::::::;XXXXX$$$XXXX$X$$$$$X$$XXX$$$Xx     ;;;x&amp;$&amp;X       X$XX$$$$$$$$$$$$$$$$$$$$$$$$$$&amp;$$$$$$$$$$
+:::::::;XXXXXXXXXX$$XX$$$$X$$$$XX$$$$Xx     ;;+$&amp;XX;      $$XX$X$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+:::::::+XXXXXX$XXXXXXX$$X$$X$$X$X$$$XXx    +;   xxX      $$XXXXX$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+::::::+XXXXXX$X$XXX$X$$$$$$$X$$X$$$$$Xx   +:;;  ;x$    .$XX$X$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+:::.:;XXXXXXXXXXX$XX$$X$$$$$$X$X$$$$XXx   ::;;;;.XX.  ;$$$$$$$X$$$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+::::;XXXXX$XXX$XX$$X$$X$$$$XXXX$$$$$XX:  x::;+x$&amp;$X: ;$$X$$$$$$$$$$$$X$$$$$$$$$$$$$$&amp;$$$$$$$$$$$$$$$
+::::xXX$$XX$$X$$$X$X$$$$$$$$$X$$$$$$$$  ;;:::;x&amp;&amp;&amp;$;+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$&amp;$$$$$$$$$$
+:::+XXXXX$X$XXXXX$X$XXX$$X$$XX$$$&amp;$$$$   :;;+x$&amp;&amp;&amp;&amp;$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+.::XXX$$X$X$X$XXXX$X$X$X$X$X$X$$$$$X$$    ;;+x&amp;&amp;&amp;&amp;&amp;$&amp;$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+::xXXXXXXX$X$XXX$XX$X$X$$$XXXX$$$$$$$x     +x$&amp;&amp;&amp;$$&amp;$$$$$$$$$$$$$$$$$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+:+XXXXXXXXX$$XXX$X$XXX$X$$$X$$$$$$$$$;;     X&amp;$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+:XXXXXXXX$$XX$$XXX$$X$$$$X$$$$$$$$$$$;;;     xxX$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+xXXXXXX$X$X$XXXX$$XX$$$$$$$X$$$$$X$$ ;;;;: .  :$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+XXXXXXXXX$X$X$X$XXX$XX$X$XXXX$$$$$$; :;;;;x   X$$$$$$&amp;$$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+XXXXXX$$$XXXXXXXX$X$XX$X$XXX$$$$X$$  ;;:;+xx X$$$$$$$$$$$X$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+XX$X$$XXXXXXXXXXXXXXX$XXXXX$$$$X$$: :;;:;+xxX$X$$$$$$$$X$$$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$&amp;$$
+XXXXXXXXX$XX$XXXXXXXXXXXXXXX$$$X$$.  ;;;+++X$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+X$XXXXXXXXXXXXXXXXXXXXXXXXX$$$$XX$    :;++X$XX$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+XXXXXXXXXXXXXXXXXXXXXXXXXXX$$$XXXX:     +X$$$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+XXXXXXXXXXXXXXXXXXXXXXXXXXX$$X$XX$+     ;XXX$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$&amp;$$
+XXXXXXXXXXXXXXXXXXXXXXXXXX$$$XXX$X$+::  XXXXX$X$X$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$</pre>
+        </div>
+
+        <div class="portrait-caption">
+          <span class="caption-tag">▸ VOICE MODEL / KAFKA, FRANZ</span>
+          <p class="caption-lead">
+            A German-speaking Jew of the Austro-Hungarian twilight, an insurance-institute
+            lawyer in Prague who wrote at night the most precise nightmares in modern literature
+            and asked that they be <em>burned</em>. The whole of this model is the gap that
+            defined him.
+          </p>
+          <p class="caption-meta">
+            Died 3 June 1924, near Vienna. His German is public domain. His two registers —
+            the anxious man and the affectless work — run on consumer hardware.
+          </p>
+          <div class="link-grid" style="margin-top:0.5rem;">
+            <a href="https://huggingface.co/lerugray/the-burrow-7b" class="link-btn" target="_blank" rel="noopener">
+              <span class="link-icon">⌗</span> Weights (HF)
+            </a>
+            <a href="https://github.com/lerugray/the-burrow" class="link-btn secondary" target="_blank" rel="noopener">
+              <span class="link-icon">⌗</span> Repo
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       THE TWO MODES — the hero feature
+       ============================================================ -->
+  <section class="modes-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>TWO FACES, ONE MODEL</span>
+        <span class="heading-rule"></span>
+      </h2>
+      <p class="section-sub">
+        Franz the clerk wrote letters he wasn't sure he'd send. Franz the author narrated the
+        impossible as if it were administrative routine. Same man, two registers — and the gap
+        between them is the most Kafka thing about him. The model holds both: one set of weights,
+        two lead-in frames. Choose which face you call.
+      </p>
+
+      <!-- the conceit, stated plainly -->
+      <div class="split-banner">
+        <div class="split-half man">
+          <div class="split-eyebrow">Mode A · the man</div>
+          <div class="split-title">The late-night letter</div>
+          <p class="split-desc">
+            Anxious, recursive, self-cancelling. Each assertion undermined by the clause that
+            follows it. The exhausted, formal address to an authority that never answers. Tender
+            and dread-struck by turns; an acute observer of his own paralysis.
+          </p>
+        </div>
+        <div class="split-pivot" aria-hidden="true">⊟</div>
+        <div class="split-half work">
+          <div class="split-eyebrow">Mode B · the work</div>
+          <div class="split-title">The recovered manuscript</div>
+          <p class="split-desc">
+            Affectless, precise, bureaucratic. The impossible reported as routine. Guilt without
+            crime, infinite deferral, the gate that was meant only for you and is now being
+            closed. The flat clerical diction that makes the nightmare unanswerable.
+          </p>
+        </div>
+      </div>
+
+      <!-- the two terminals -->
+      <div class="modes-terminals">
+
+        <!-- MODE A — the man -->
+        <div class="mode-terminal man" id="manTerminal">
+          <div class="terminal-bar">
+            <span class="terminal-label">the-burrow:man</span>
+            <div class="terminal-nav">
+              <button class="nav-btn" id="manPrev" aria-label="Previous, mode A">&#9664;</button>
+              <span class="frame-counter" id="manCounter">1 / 3</span>
+              <button class="nav-btn" id="manNext" aria-label="Next, mode A">&#9654;</button>
+            </div>
+          </div>
+          <div class="mode-frame">
+            Franz Kafka, in a letter written late at night and not certain he will send it, sets
+            down what he thinks about <span class="frame-slot" id="manSlot">the question of whether to send this at all</span>:
+          </div>
+          <div class="mode-body">
+            <div class="mode-prompt" id="manPrompt">on whether to send this at all</div>
+            <div class="mode-text" id="manText"></div>
+          </div>
+        </div>
+
+        <!-- MODE B — the work -->
+        <div class="mode-terminal work" id="workTerminal">
+          <div class="terminal-bar">
+            <span class="terminal-label">the-burrow:work</span>
+            <div class="terminal-nav">
+              <button class="nav-btn" id="workPrev" aria-label="Previous, mode B">&#9664;</button>
+              <span class="frame-counter" id="workCounter">1 / 3</span>
+              <button class="nav-btn" id="workNext" aria-label="Next, mode B">&#9654;</button>
+            </div>
+          </div>
+          <div class="mode-frame">
+            The following is recovered from an unfinished manuscript. It concerns
+            <span class="frame-slot" id="workSlot">the matter of the permit</span> — though, as
+            with all such matters, it proves on examination to be not so simple as it first
+            appeared.
+          </div>
+          <div class="mode-body">
+            <div class="mode-prompt" id="workPrompt">on the matter of the permit</div>
+            <div class="mode-text" id="workText"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCURACY NOTE -->
+  <div class="accuracy-note">
+    <div class="container">
+      <p class="accuracy-note-text">A small language model speaks here. The samples above are saved demonstration outputs, not a live prompt — representative of the two registers, freely invented. It makes up names, dates, sources, events. Read it for the voice, not the record.</p>
+    </div>
+  </div>
+
+  <!-- DISCLAIMER CALLOUT -->
+  <div class="accuracy-note" style="border-top:none; padding-top:0.5rem; padding-bottom:1.5rem;">
+    <div class="container">
+      <div class="disclaimer-callout">
+        <p><strong>This is not Franz Kafka, and it is not an oracle.</strong> It imitates the register of his letters and his fiction &#8212; the anxious man, the bureaucratic dread &#8212; because the work is worth hearing, not because any of it is true or a guide. You are not speaking with him, or with anyone. It is an amateur imitation that errs freely and gets things wrong, and it is not a way to reach the dead; someone with more skill could do this far better than I have. Nothing it sets down is advice, prophecy, or instruction. Read it to understand two voices that once shared one man &#8212; never to act on what it says.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>THE VOICE</span>
+        <span class="heading-rule"></span>
+      </h2>
+
+      <div class="about-grid">
+        <div class="about-body">
+          <p class="lead">
+            THE BURROW is a 7B language model tuned to speak in the two voices of Franz Kafka
+            (1883&#8211;1924). It runs locally via <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>.
+            No cloud. No API. No subscription.
+          </p>
+          <p>
+            The model inhabits both registers Kafka lived between. <em>The man</em>: the
+            self-doubting correspondent of the <em>Letter to His Father</em> and the letters to
+            Felice Bauer and Milena Jesenská &#8212; recursive, qualified, hesitant.
+            <em>The work</em>: the affectless narrator of <em>The Trial</em>, <em>The Castle</em>,
+            <em>The Metamorphosis</em>, and <em>The Burrow</em> &#8212; the impossible reported as
+            paperwork. The fleet's lead-in-frame trick keeps the two from bleeding into one.
+          </p>
+          <p>
+            The training corpus is built only from clean sources: Ian Johnston's
+            public-domain English translations as the spine of the work-register, David Wyllie's
+            Project Gutenberg texts, and our own translations of the public-domain German
+            originals for the letters and the longer novels. No copyrighted translation ever
+            enters the corpus. Weights and method are public.
+          </p>
+          <p class="about-footnote">
+            Part of <a href="https://lerugray.github.io/the-elect/" target="_blank" rel="noopener">The Elect</a> voice lab.
+            The corpus selection, cleaning, and translation are the work; the underlying German is public domain.
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">7B</span>
+            <span class="stat-label">parameters</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">—</div>
+          <div class="stat-item">
+            <span class="stat-num">2</span>
+            <span class="stat-label">frame-selected modes</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">—</div>
+          <div class="stat-item">
+            <span class="stat-num">local</span>
+            <span class="stat-label">runs on your iron</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true">—</div>
+          <div class="stat-item">
+            <span class="stat-num">PD</span>
+            <span class="stat-label">clean-source corpus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LINKS
+       ============================================================ -->
+  <section class="links-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>OBTAIN &amp; RUN</span>
+        <span class="heading-rule"></span>
+      </h2>
+
+      <div class="link-grid">
+        <a href="https://huggingface.co/lerugray/the-burrow-7b" class="link-btn" target="_blank" rel="noopener">
+          <span class="link-icon">⌗</span> Weights on Hugging Face
+        </a>
+        <a href="https://github.com/lerugray/the-burrow" class="link-btn secondary" target="_blank" rel="noopener">
+          <span class="link-icon">⌗</span> GitHub repo
+        </a>
+        <a href="https://lerugray.github.io/the-elect/" class="link-btn roster" target="_blank" rel="noopener">
+          <span class="link-icon">⊟</span> The Elect — voice lab roster
+        </a>
+      </div>
+
+      <p class="license-note">
+        Two Ollama tags from one set of weights: <code>the-burrow-man</code> (Mode A) and
+        <code>the-burrow-work</code> (Mode B). Modelfiles and evals are public; the training
+        corpus is withheld (the source selection, cleaning, and our PD-German translations are
+        the IP). Attribution: Ray Weiss / The Elect.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       METHOD
+       ============================================================ -->
+  <section class="method-section">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-rule"></span>
+        <span>HOW IT WAS MADE</span>
+        <span class="heading-rule"></span>
+      </h2>
+
+      <div class="method-inner">
+        <div class="method-rows">
+          <div class="method-step">
+            <div class="step-num">01</div>
+            <div class="step-title">BASE MODEL</div>
+            <p>Qwen2.5-7B-Instruct &#8212; a 7B instruction-tuned base. Chosen for strong
+            instruction-following and the small VRAM footprint that makes local inference
+            accessible.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">02</div>
+            <div class="step-title">FINE-TUNING</div>
+            <p>A QLoRA fine-tune on a mode-tagged corpus &#8212; the work-register (Johnston,
+            Wyllie) and the man-register (our PD-German translations of the letters), kept
+            distinct so the two voices stay separate. Trained on a rented GPU.</p>
+          </div>
+          <div class="method-step">
+            <div class="step-num">03</div>
+            <div class="step-title">TWO FRAMES</div>
+            <p>Two Modelfile lead-in frames address the same weights: the late-night letter
+            (Mode A) and the recovered manuscript (Mode B). Evals check that each frame elicits
+            its register and that the two don't bleed.</p>
+          </div>
+        </div>
+        <div class="method-stack">
+          <span class="stack-label">Stack</span>
+          <div class="stack-items">
+            <span class="stack-item">Qwen2.5-7B</span>
+            <span class="stack-item">QLoRA</span>
+            <span class="stack-item">Unsloth</span>
+            <span class="stack-item">Ollama</span>
+            <span class="stack-item">GGUF</span>
+            <span class="stack-withheld">· corpus withheld</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-sigil">⊟ THE ELECT ⊟</div>
+      <p class="footer-note">
+        THE BURROW is a voice model, not a factual source &#8212; not the real Franz Kafka, not
+        an oracle, not a way to reach the dead. It is an amateur imitation that errs. The
+        historical Kafka died in 1924. Read it for the register; act on none of it.
+      </p>
+      <div class="footer-links">
+        <a href="https://lerugray.github.io/the-elect/" class="footer-link" target="_blank" rel="noopener">The Elect</a>
+        <span class="footer-sep">·</span>
+        <a href="https://huggingface.co/lerugray/the-burrow-7b" class="footer-link" target="_blank" rel="noopener">Hugging Face</a>
+        <span class="footer-sep">·</span>
+        <a href="https://github.com/lerugray/the-burrow" class="footer-link" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
